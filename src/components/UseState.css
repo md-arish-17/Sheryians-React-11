@@ -1,0 +1,8 @@
+button{
+    padding: 0.8rem;
+    background-color: rgb(225, 163, 225);
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 10px;
+}
